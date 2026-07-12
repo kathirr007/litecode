@@ -1,0 +1,20 @@
+{
+  "name": "litecode",
+  "private": true,
+  "workspaces": [
+    "server",
+    "cli"
+  ],
+  "scripts": {
+    "dev": "bun run --filter '*' dev",
+    "dev:server": "bun run --filter server dev",
+    "dev:cli": "cd cli && bun run dev",
+    "start": "bun run --filter '*' start",
+    "start:server": "bun run --filter server start",
+    "start:cli": "cd cli && bun run start"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "latest"
+  }
+}
